@@ -45,7 +45,7 @@ function documentState(type, documentIndex) {
 
 test("document recovery prompts clearly request a photo for every supported document", async () => {
   const cases = [
-    ["individual", 0, "📕 *Паспорт*\n\n📸 Надішліть фото першої сторінки паспорта."],
+    ["individual", 0, "📕 *Паспорт*\n\n📸 Надішліть фото ТІЛЬКИ першої сторінки паспорта."],
     ["individual", 1, "🪪 *РНОКПП (ідентифікаційний код)*\n\n📸 Надішліть фото РНОКПП"],
     ["individual", 2, "📄 *Військово-обліковий або службовий документ*"],
     ["individual", 3, "🏅 *Посвідчення учасника бойових дій (УБД)*"],
